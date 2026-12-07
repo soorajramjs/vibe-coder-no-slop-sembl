@@ -184,6 +184,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** context-dot-dev/enrichable, formbricks/formbricks
 - **First try:** Ask Claude Code to install it and run an app store and Reddit check on one topic you care about.
 
+### [ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) · new · install once · status: new
+- **What:** A set of research skills for AI assistants: mine comments, find outlier posts, read Reddit threads, tear down ad libraries and run social listening across 40+ platforms, with every claim linked to its source.
+- **Why for you:** Social listening is your top lane-a priority: the comment-mining and reddit-research skills hand back verbatim consumer language and complaints, the raw material for tension hunting in a category.
+- **Public why:** Turns 'go read what people say about X on Reddit, YouTube and Instagram' into a cited voice-of-customer report instead of hours of scrolling.
+- **Jobs:** collect consumer voice, study a brand or market
+- **Use when:** I want to know what customers complain about in a category, I want hooks and angles from top-performing posts, I want to tear down a competitor's ads
+- **First try:** Install the plugin, sign in once (free credits), and run comment-mining on one YouTube review video in a category you know. (https://scrapeatlas.com)
+
 ### [umami-software/umami](https://github.com/umami-software/umami) · evergreen · click and use · status: new
 - **What:** Simple, cookie-free website analytics that shows visitors, pages, sources and events on one clean dashboard.
 - **Why for you:** Drop one script tag into last-bencher, frontrow or any Vercel musing and see who plays and where they drop off.
@@ -351,6 +359,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** alltheplaces/alltheplaces
 - **First try:** Open the catalog site, try the Nighttime Lights tool and compare two districts you know. (https://yashveeeeeeer.github.io/india-geodata/)
 
+### [yihui-dev/how-profitable-startups-grow](https://github.com/yihui-dev/how-profitable-startups-grow) · new · click and use · status: new
+- **What:** A weekly-updated table of 800+ small startups with their revenue band, 30-day growth trend, category and how each one gets customers.
+- **Why for you:** Startup financials are a lane-b focus: before building a musing into something real, check which small products in that category actually make money and how they found users.
+- **Public why:** A reality check for side-project ideas: see which small products in a category earn real revenue and which acquisition route got them there.
+- **Jobs:** find data, study a brand or market
+- **Use when:** I want to know if a product idea can make money, I want to see how small startups find customers, I want examples of profitable niche apps
+- **First try:** Open the README, jump to the category closest to your next idea, and note the top three by revenue and their growth route. (https://github.com/yihui-dev/how-profitable-startups-grow#by-category)
+
 ## c. Design themes
 
 ### [allweonedev/presentation-ai](https://github.com/allweonedev/presentation-ai) · evergreen · click and use · status: new
@@ -425,6 +441,15 @@ While building, search it with `python radar.py find <words>`.
 - **Use when:** characters or personas need faces, placeholder user avatars, pixel-art characters
 - **Pairs with:** phosphor-icons/homepage
 - **First try:** Open the playground, try the hand-drawn and pixel styles with five persona names, and download SVGs. Check each style's licence. (https://www.dicebear.com/playground)
+
+### [diego3g/craft](https://github.com/diego3g/craft) · new · install once · status: new
+- **What:** Design skills that make an AI assistant work like a careful designer: write a short brief, list every state a screen can be in, reuse your design system, and check its own work.
+- **Why for you:** The Daily Reader site and every musing need screens that hold up in empty, loading and error states; craft writes the design brief once and keeps later screens consistent.
+- **Public why:** Stops AI-built screens from looking unfinished: every page gets a design brief, all its states, and a consistent look.
+- **Jobs:** make it look good, build an app faster, extend Claude
+- **Use when:** my AI-built app looks inconsistent, I want screens with empty and error states handled, I want a design brief before building
+- **Pairs with:** mocasus/unprompted
+- **First try:** Install the plugin in Claude, run the setup command on your current project and read the design brief it writes. (https://github.com/diego3g/craft#install)
 
 ### [ellisonleao/magictools](https://github.com/ellisonleao/magictools) · evergreen · click and use · status: new
 - **What:** A long-running curated list of game development resources: free art, sound, fonts, tools and tutorials.
@@ -580,6 +605,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** jdan/98.css, Orama-Interactive/Pixelorama
 - **First try:** Ask Claude Code to add NES.css to a page and restyle the start screen with its dialog and button classes. (https://nostalgic-css.github.io/NES.css/)
 - **Notes:** Not updated since 2024; finished and still the reference pixel look.
+
+### [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) · new · install once · status: new
+- **What:** A slide skill that first paints the whole deck as a design in a named art style, lets you approve the direction, then rebuilds each slide as editable HTML and exports PPTX.
+- **Why for you:** Slide themes are your lane-c priority: this produces decks with a real illustrated art direction (one character and world across slides), far from the template look.
+- **Public why:** Makes decks that look art-directed rather than templated, and still exports editable PowerPoint.
+- **Jobs:** make slides and visuals, make it look good
+- **Use when:** I want a deck with a distinctive illustrated style, I want vertical image carousels for social, I need editable PPTX at the end
+- **First try:** Install the skill and ask for a 5-slide deck on any topic; pick one of the three art directions it offers and export the PPTX. (https://slide.oiloil.org)
 
 ### [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) · new · install once · status: new
 - **What:** A design add-on for AI builders that mocks up three different visual directions for your app side by side so you can pick one before it builds.
@@ -882,6 +915,22 @@ While building, search it with `python radar.py find <words>`.
 
 ## e. Consumer and FMCG
 
+### [AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade) · new · install once · status: new
+- **What:** An open-source tracker that asks ChatGPT, Gemini, Perplexity and other AI engines the questions buyers ask, shows which brands they recommend, and gives a ranked list of pages to fix.
+- **Why for you:** AI answers are becoming a new shelf for brands; this shows which FMCG brands ChatGPT and Gemini name for a category question, for cents instead of a $144/month tool.
+- **Public why:** Find out whether AI assistants recommend your brand or your competitors, and what to change so they name you, without paying for an enterprise GEO tool.
+- **Jobs:** study a brand or market
+- **Use when:** I want to know which brands AI assistants recommend, I want to track my brand's visibility in AI answers, I want a cheap alternative to paid AEO/GEO tools
+- **First try:** Open the demo report in the browser, then have your AI builder install it and run the free site audit on one brand's website. (https://alexjcomeau.github.io/marmalade/)
+
+### [backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill) · new · click and use · status: new
+- **What:** 365 free marketing method cards (English and Traditional Chinese) organised like specialist departments: positioning, pricing, promotions, ad copy, Meta and Google ads, SEO and AI search.
+- **Why for you:** A structured method library for brand and shopper problems, useful as a checklist when stress-testing a marketing plan or launch idea against named methods.
+- **Public why:** Gives an AI assistant a proven step-by-step marketing method for the exact problem you have, instead of a generic list of tips.
+- **Jobs:** study a brand or market, extend Claude
+- **Use when:** I don't know which marketing problem to fix first, my ads get clicks but no orders, I need a promotion calendar for a sales season
+- **First try:** Open the English index, pick the method for 'customer purchase hesitations', and run it with an AI on one product page. (https://github.com/backtrue/thinkwithblack-skill/blob/main/en/README.md)
+
 ### [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) · new · install once · status: new
 - **What:** 32 free marketing add-ons for AI builders: research, positioning, copy, landing pages, SEO, AI search, ads, email and content, built from real campaigns.
 - **Why for you:** Positioning and launch copy for any musings app; also handy for brand work.
@@ -1117,6 +1166,14 @@ While building, search it with `python radar.py find <words>`.
 - **Use when:** a page might change or disappear, keeping proof of a listing or claim
 - **Pairs with:** obsidianmd/obsidian-clipper
 - **First try:** Install from the Chrome or Edge store and save one product page with one click.
+
+### [hyeonsang010716/OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) · new · install once · status: new
+- **What:** Turns PDF, Word, PowerPoint, Excel, EPUB, email and image files into clean Markdown, keeping tables, speaker notes and charts (as data tables), with no GPU or model download.
+- **Why for you:** Reports and decks in your reading pile lose their tables and chart numbers in plain text extraction; this keeps PPT charts as data tables and speaker notes as text.
+- **Public why:** Get clean, structured text out of messy real-world documents, including charts and tables, ready to paste into any AI.
+- **Jobs:** analyse data, use open AI models
+- **Use when:** I want to feed reports and decks to an AI, I need the numbers inside PowerPoint charts, PDF tables come out garbled
+- **First try:** Have your AI builder install it and convert one chart-heavy industry deck; check whether the chart numbers came through. (https://pypi.org/project/opendockit/)
 
 ### [iSoron/uhabits](https://github.com/iSoron/uhabits) · evergreen · click and use · status: new
 - **What:** Loop Habit Tracker: a well-loved open Android app for tracking habits with streaks, scores and charts.
@@ -1370,6 +1427,14 @@ While building, search it with `python radar.py find <words>`.
 - **Use when:** CSV too big to paste into chat, repeatable cohort or churn numbers, asking Claude questions across several files
 - **Pairs with:** anthropics/skills, microsoft/data-formulator
 - **First try:** In Claude Code run: claude mcp add --scope user duckdb --transport stdio -- uvx mcp-server-motherduck --db-path :memory: --read-write --allow-switch-databases, then ask it to summarise a CSV by path.
+
+### [nocodb/nocodb](https://github.com/nocodb/nocodb) · evergreen · install once · status: new
+- **What:** A free, open-source Airtable alternative: a spreadsheet that is really a database, with grid, kanban, gallery and form views and a ready API.
+- **Why for you:** When a musing outgrows a JSON file (trackers, catalogs, survey responses), this gives a spreadsheet you can edit by hand and an app can read from.
+- **Public why:** Turn a spreadsheet into a real database with forms, views and an API, without code and without paying per seat.
+- **Jobs:** analyse data, build an app faster
+- **Use when:** my spreadsheet has become a database, I want a form that fills a table, my app needs data I can edit by hand
+- **First try:** Try the hosted version free, import one CSV, and switch it to kanban and gallery views. (https://nocodb.com)
 
 ### [OpenRefine/OpenRefine](https://github.com/OpenRefine/OpenRefine) · evergreen · install once · status: new
 - **What:** A free desktop tool that cleans messy spreadsheets: merges spelling variants, splits columns and fixes formats in bulk.
@@ -1705,6 +1770,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** NickeManarin/ScreenToGif, obsproject/obs-studio
 - **First try:** Download the Windows app from cap.so, record a one-minute walkthrough of a deck and copy the link. (https://cap.so)
 
+### [hajdu-patrik/clippy](https://github.com/hajdu-patrik/clippy) · new · needs setup · status: new
+- **What:** A free local app that turns a long video, podcast or stream into vertical 9:16 clips with word-by-word captions, then lets you edit clips by chatting.
+- **Why for you:** Your podcasts (The Missing Variable, No Fluff Marketing) can become Shorts and Reels without a paid clipper; it runs on Windows with a one-step installer.
+- **Public why:** Free, private alternative to paid AI clippers: long videos in, captioned short clips out, on your own computer.
+- **Jobs:** make podcasts and content
+- **Use when:** I want Shorts or Reels from a long video, I don't want to pay for an AI clipper, I want captions burned into clips
+- **First try:** Run the Windows install script, paste one podcast link and see which three moments it picks. (https://clippyai.vercel.app)
+
 ### [HamSanders/soundbox](https://github.com/HamSanders/soundbox) · new · install once · status: new
 - **What:** Mirli: a free desktop app that makes sound effects, music with lyrics, text-to-speech and voice clones on your own computer, with no account or credits.
 - **Why for you:** Game SFX for last-bencher and voices for frontrow personas, offline.
@@ -1723,6 +1796,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** mltframework/shotcut, SubtitleEdit/subtitleedit
 - **First try:** Download the Windows ZIP, run MoneyPrinterTurbo.exe, add an AI API key and a free Pexels key, and make one 30-second video.
 - **Notes:** Needs an LLM API key and setup; good for seeing how faceless short videos are made.
+
+### [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) · new · install once · status: new
+- **What:** Breaks any video down shot by shot: whether each shot was filmed, AI-generated or coded, how it was made, and a plan to remake it, as a readable report.
+- **Why for you:** Ad teardowns for FMCG launches: feed it a competitor's TikTok or TV spot and get the shot structure, hook and a remake plan for your own product.
+- **Public why:** Learn exactly how a winning ad or viral video was built, shot by shot, and get a plan to remake it for your own product.
+- **Jobs:** make podcasts and content, study a brand or market
+- **Use when:** I want to understand why an ad works, I want to remake a video style for my product, I want to know if a video is AI-generated
+- **First try:** Ask your AI builder to install it and break down one 30-second ad you admire; open the report.html. (https://www.reavideo.ai/)
 
 ### [mifi/lossless-cut](https://github.com/mifi/lossless-cut) · evergreen · install once · status: new
 - **What:** Cuts and trims video or audio files instantly without re-encoding, so quality stays the same and exports take seconds.

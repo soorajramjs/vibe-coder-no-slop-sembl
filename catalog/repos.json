@@ -606,6 +606,35 @@
     "prompt": "Help me install research-sources (github.com/SamuelZ12/research-sources), then collect recent Reddit and YouTube comments about my topic into one clean file with author, date and engagement, for personal research only, and explain each step."
   },
   {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "lane": "a",
+    "type": "latest",
+    "what": "A set of research skills for AI assistants: mine comments, find outlier posts, read Reddit threads, tear down ad libraries and run social listening across 40+ platforms, with every claim linked to its source.",
+    "why_for_you": "Social listening is your top lane-a priority: the comment-mining and reddit-research skills hand back verbatim consumer language and complaints, the raw material for tension hunting in a category.",
+    "public_why": "Turns 'go read what people say about X on Reddit, YouTube and Instagram' into a cited voice-of-customer report instead of hours of scrolling.",
+    "jobs": [
+      "collect consumer voice",
+      "study a brand or market"
+    ],
+    "use_when": [
+      "I want to know what customers complain about in a category",
+      "I want hooks and angles from top-performing posts",
+      "I want to tear down a competitor's ads"
+    ],
+    "effort": "install once",
+    "first_try": "Install the plugin, sign in once (free credits), and run comment-mining on one YouTube review video in a category you know.",
+    "prompt": "Install Social Media Agent Skills (github.com/ScrapeAtlas/social-media-agent-skills), connect it, and run a comment-mining report on the top 3 YouTube reviews for my product category: list pains, objections and buying triggers with verbatim quotes.",
+    "try_url": "https://scrapeatlas.com",
+    "pairs_with": [],
+    "stars_at_pick": 78,
+    "created": "2026-11-04",
+    "license": "MIT",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
+  },
+  {
     "repo": "umami-software/umami",
     "try_url": "https://umami.is",
     "lane": "a",
@@ -1161,6 +1190,35 @@
     "prompt": "Use the India geodata catalog (github.com/yashveeeeeeer/india-geodata) to find district boundaries and night-time lights by district for my India map project, download them, and show both on one simple map."
   },
   {
+    "repo": "yihui-dev/how-profitable-startups-grow",
+    "lane": "b",
+    "type": "latest",
+    "what": "A weekly-updated table of 800+ small startups with their revenue band, 30-day growth trend, category and how each one gets customers.",
+    "why_for_you": "Startup financials are a lane-b focus: before building a musing into something real, check which small products in that category actually make money and how they found users.",
+    "public_why": "A reality check for side-project ideas: see which small products in a category earn real revenue and which acquisition route got them there.",
+    "jobs": [
+      "find data",
+      "study a brand or market"
+    ],
+    "use_when": [
+      "I want to know if a product idea can make money",
+      "I want to see how small startups find customers",
+      "I want examples of profitable niche apps"
+    ],
+    "effort": "click and use",
+    "first_try": "Open the README, jump to the category closest to your next idea, and note the top three by revenue and their growth route.",
+    "prompt": "Use the How Profitable Startups Grow table (github.com/yihui-dev/how-profitable-startups-grow) to list the five highest-revenue startups in my product's category, how each acquires customers, and what that suggests for my launch plan.",
+    "try_url": "https://github.com/yihui-dev/how-profitable-startups-grow#by-category",
+    "pairs_with": [],
+    "stars_at_pick": 189,
+    "created": "2026-11-03",
+    "license": "MIT",
+    "url": "https://github.com/yihui-dev/how-profitable-startups-grow",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
+  },
+  {
     "repo": "allweonedev/presentation-ai",
     "try_url": "http://presentation.allweone.com",
     "lane": "c",
@@ -1404,6 +1462,39 @@
     "status": "new",
     "notes": "",
     "prompt": "Add DiceBear (github.com/dicebear/dicebear) avatars to my app so each user or character gets a unique face made from their name, and help me pick a style in its playground first."
+  },
+  {
+    "repo": "diego3g/craft",
+    "lane": "c",
+    "type": "latest",
+    "what": "Design skills that make an AI assistant work like a careful designer: write a short brief, list every state a screen can be in, reuse your design system, and check its own work.",
+    "why_for_you": "The Daily Reader site and every musing need screens that hold up in empty, loading and error states; craft writes the design brief once and keeps later screens consistent.",
+    "public_why": "Stops AI-built screens from looking unfinished: every page gets a design brief, all its states, and a consistent look.",
+    "jobs": [
+      "make it look good",
+      "build an app faster",
+      "extend Claude"
+    ],
+    "use_when": [
+      "my AI-built app looks inconsistent",
+      "I want screens with empty and error states handled",
+      "I want a design brief before building"
+    ],
+    "effort": "install once",
+    "first_try": "Install the plugin in Claude, run the setup command on your current project and read the design brief it writes.",
+    "prompt": "Install craft (github.com/diego3g/craft), run its setup to write a design brief for my app, then redesign my main screen with every state (empty, loading, error, full) using that brief.",
+    "try_url": "https://github.com/diego3g/craft#install",
+    "pairs_with": [
+      "mocasus/unprompted"
+    ],
+    "stars_at_pick": 567,
+    "created": "2026-11-15",
+    "license": "unclear",
+    "url": "https://github.com/diego3g/craft",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": "",
+    "try_today": "2026-12-07"
   },
   {
     "repo": "ellisonleao/magictools",
@@ -1935,6 +2026,35 @@
     "picked_on": "2026-12-05",
     "status": "new",
     "prompt": "Add NES.css (github.com/nostalgic-css/NES.css) to my web app so the buttons, boxes and dialogs look like an 8-bit Nintendo game, and show me the main screen before changing anything else."
+  },
+  {
+    "repo": "oil-oil/oil-slide",
+    "lane": "c",
+    "type": "latest",
+    "what": "A slide skill that first paints the whole deck as a design in a named art style, lets you approve the direction, then rebuilds each slide as editable HTML and exports PPTX.",
+    "why_for_you": "Slide themes are your lane-c priority: this produces decks with a real illustrated art direction (one character and world across slides), far from the template look.",
+    "public_why": "Makes decks that look art-directed rather than templated, and still exports editable PowerPoint.",
+    "jobs": [
+      "make slides and visuals",
+      "make it look good"
+    ],
+    "use_when": [
+      "I want a deck with a distinctive illustrated style",
+      "I want vertical image carousels for social",
+      "I need editable PPTX at the end"
+    ],
+    "effort": "install once",
+    "first_try": "Install the skill and ask for a 5-slide deck on any topic; pick one of the three art directions it offers and export the PPTX.",
+    "prompt": "Install Oil Slide (github.com/oil-oil/oil-slide) and make a 6-slide deck on my topic: show me three art directions first, then build the chosen one as editable slides and export PPTX. Use your own image tool, not paid credits.",
+    "try_url": "https://slide.oiloil.org",
+    "pairs_with": [],
+    "stars_at_pick": 268,
+    "created": "2026-11-27",
+    "license": "MIT",
+    "url": "https://github.com/oil-oil/oil-slide",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
   },
   {
     "repo": "oil-oil/oil-ui",
@@ -2948,6 +3068,63 @@
     "prompt": "Help me install Meetily (github.com/Zackriya-Solutions/meetily) on my computer, then record and transcribe my next interview and get a short summary, keeping everything on my own machine."
   },
   {
+    "repo": "AlexjComeau/marmalade",
+    "lane": "e",
+    "type": "latest",
+    "what": "An open-source tracker that asks ChatGPT, Gemini, Perplexity and other AI engines the questions buyers ask, shows which brands they recommend, and gives a ranked list of pages to fix.",
+    "why_for_you": "AI answers are becoming a new shelf for brands; this shows which FMCG brands ChatGPT and Gemini name for a category question, for cents instead of a $144/month tool.",
+    "public_why": "Find out whether AI assistants recommend your brand or your competitors, and what to change so they name you, without paying for an enterprise GEO tool.",
+    "jobs": [
+      "study a brand or market"
+    ],
+    "use_when": [
+      "I want to know which brands AI assistants recommend",
+      "I want to track my brand's visibility in AI answers",
+      "I want a cheap alternative to paid AEO/GEO tools"
+    ],
+    "effort": "install once",
+    "first_try": "Open the demo report in the browser, then have your AI builder install it and run the free site audit on one brand's website.",
+    "prompt": "Install Marmalade (github.com/AlexjComeau/marmalade), run its free audit on my website, then set up 10 buyer questions for my category and show which brands the AI engines recommend and what pages I should write.",
+    "try_url": "https://alexjcomeau.github.io/marmalade/",
+    "pairs_with": [],
+    "stars_at_pick": 95,
+    "created": "2026-11-29",
+    "license": "MIT",
+    "url": "https://github.com/AlexjComeau/marmalade",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
+  },
+  {
+    "repo": "backtrue/thinkwithblack-skill",
+    "lane": "e",
+    "type": "latest",
+    "what": "365 free marketing method cards (English and Traditional Chinese) organised like specialist departments: positioning, pricing, promotions, ad copy, Meta and Google ads, SEO and AI search.",
+    "why_for_you": "A structured method library for brand and shopper problems, useful as a checklist when stress-testing a marketing plan or launch idea against named methods.",
+    "public_why": "Gives an AI assistant a proven step-by-step marketing method for the exact problem you have, instead of a generic list of tips.",
+    "jobs": [
+      "study a brand or market",
+      "extend Claude"
+    ],
+    "use_when": [
+      "I don't know which marketing problem to fix first",
+      "my ads get clicks but no orders",
+      "I need a promotion calendar for a sales season"
+    ],
+    "effort": "click and use",
+    "first_try": "Open the English index, pick the method for 'customer purchase hesitations', and run it with an AI on one product page.",
+    "prompt": "Use the ThinkWithBlack marketing skills (github.com/backtrue/thinkwithblack-skill), English set: find the method that fits my problem, then walk me through it step by step using my product page and reviews.",
+    "try_url": "https://github.com/backtrue/thinkwithblack-skill/blob/main/en/README.md",
+    "pairs_with": [],
+    "stars_at_pick": 283,
+    "created": "2026-10-09",
+    "license": "MIT",
+    "url": "https://github.com/backtrue/thinkwithblack-skill",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
+  },
+  {
     "repo": "boringmarketer/boring-marketing-skills",
     "try_url": "https://boringmarketing.com",
     "lane": "e",
@@ -3732,6 +3909,35 @@
     "status": "new",
     "notes": "",
     "prompt": "Help me add the SingleFile browser extension (github.com/gildas-lormeau/SingleFile) and show me how to save a full copy of a web page I need to keep as proof, as one HTML file in my project folder."
+  },
+  {
+    "repo": "hyeonsang010716/OpenDocKit",
+    "lane": "f",
+    "type": "latest",
+    "what": "Turns PDF, Word, PowerPoint, Excel, EPUB, email and image files into clean Markdown, keeping tables, speaker notes and charts (as data tables), with no GPU or model download.",
+    "why_for_you": "Reports and decks in your reading pile lose their tables and chart numbers in plain text extraction; this keeps PPT charts as data tables and speaker notes as text.",
+    "public_why": "Get clean, structured text out of messy real-world documents, including charts and tables, ready to paste into any AI.",
+    "jobs": [
+      "analyse data",
+      "use open AI models"
+    ],
+    "use_when": [
+      "I want to feed reports and decks to an AI",
+      "I need the numbers inside PowerPoint charts",
+      "PDF tables come out garbled"
+    ],
+    "effort": "install once",
+    "first_try": "Have your AI builder install it and convert one chart-heavy industry deck; check whether the chart numbers came through.",
+    "prompt": "Install OpenDocKit (github.com/hyeonsang010716/OpenDocKit) and convert the files in my folder to Markdown, keeping tables and chart data, then list any warnings it reports.",
+    "try_url": "https://pypi.org/project/opendockit/",
+    "pairs_with": [],
+    "stars_at_pick": 74,
+    "created": "2026-11-11",
+    "license": "MIT",
+    "url": "https://github.com/hyeonsang010716/OpenDocKit",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
   },
   {
     "repo": "iSoron/uhabits",
@@ -4594,6 +4800,35 @@
     "status": "new",
     "notes": "",
     "prompt": "Set up the DuckDB connector (github.com/motherduckdb/mcp-server-motherduck) so you can query my large CSV files directly, then answer my first question using all the rows, and tell me before changing any settings."
+  },
+  {
+    "repo": "nocodb/nocodb",
+    "lane": "g",
+    "type": "evergreen",
+    "what": "A free, open-source Airtable alternative: a spreadsheet that is really a database, with grid, kanban, gallery and form views and a ready API.",
+    "why_for_you": "When a musing outgrows a JSON file (trackers, catalogs, survey responses), this gives a spreadsheet you can edit by hand and an app can read from.",
+    "public_why": "Turn a spreadsheet into a real database with forms, views and an API, without code and without paying per seat.",
+    "jobs": [
+      "analyse data",
+      "build an app faster"
+    ],
+    "use_when": [
+      "my spreadsheet has become a database",
+      "I want a form that fills a table",
+      "my app needs data I can edit by hand"
+    ],
+    "effort": "install once",
+    "first_try": "Try the hosted version free, import one CSV, and switch it to kanban and gallery views.",
+    "prompt": "Set up NocoDB (github.com/nocodb/nocodb), import my CSV as a table, add a form view for new entries, and show me how my app can read the table through its API.",
+    "try_url": "https://nocodb.com",
+    "pairs_with": [],
+    "stars_at_pick": 65692,
+    "created": "2017-10-29",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/nocodb/nocodb",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
   },
   {
     "repo": "OpenRefine/OpenRefine",
@@ -5734,6 +5969,34 @@
     "prompt": "Help me install Cap (github.com/CapSoftware/Cap) on my computer, then record a short walkthrough of my app, trim it, and get a share link I can post alongside my project."
   },
   {
+    "repo": "hajdu-patrik/clippy",
+    "lane": "k",
+    "type": "latest",
+    "what": "A free local app that turns a long video, podcast or stream into vertical 9:16 clips with word-by-word captions, then lets you edit clips by chatting.",
+    "why_for_you": "Your podcasts (The Missing Variable, No Fluff Marketing) can become Shorts and Reels without a paid clipper; it runs on Windows with a one-step installer.",
+    "public_why": "Free, private alternative to paid AI clippers: long videos in, captioned short clips out, on your own computer.",
+    "jobs": [
+      "make podcasts and content"
+    ],
+    "use_when": [
+      "I want Shorts or Reels from a long video",
+      "I don't want to pay for an AI clipper",
+      "I want captions burned into clips"
+    ],
+    "effort": "needs setup",
+    "first_try": "Run the Windows install script, paste one podcast link and see which three moments it picks.",
+    "prompt": "Install Clippy (github.com/hajdu-patrik/clippy) on my computer using its one-step installer, then turn this podcast episode link into three vertical clips with captions.",
+    "try_url": "https://clippyai.vercel.app",
+    "pairs_with": [],
+    "stars_at_pick": 91,
+    "created": "2026-11-15",
+    "license": "unclear",
+    "url": "https://github.com/hajdu-patrik/clippy",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
+  },
+  {
     "repo": "HamSanders/soundbox",
     "try_url": "https://mirli.app/",
     "lane": "k",
@@ -5795,6 +6058,35 @@
     "picked_on": "2026-12-05",
     "status": "new",
     "prompt": "Help me install MoneyPrinterTurbo (github.com/harry0703/MoneyPrinterTurbo) on my computer, then make one short vertical video draft from my topic with voiceover, subtitles and music, and explain each setting."
+  },
+  {
+    "repo": "JuneYaooo/rea-video",
+    "lane": "k",
+    "type": "latest",
+    "what": "Breaks any video down shot by shot: whether each shot was filmed, AI-generated or coded, how it was made, and a plan to remake it, as a readable report.",
+    "why_for_you": "Ad teardowns for FMCG launches: feed it a competitor's TikTok or TV spot and get the shot structure, hook and a remake plan for your own product.",
+    "public_why": "Learn exactly how a winning ad or viral video was built, shot by shot, and get a plan to remake it for your own product.",
+    "jobs": [
+      "make podcasts and content",
+      "study a brand or market"
+    ],
+    "use_when": [
+      "I want to understand why an ad works",
+      "I want to remake a video style for my product",
+      "I want to know if a video is AI-generated"
+    ],
+    "effort": "install once",
+    "first_try": "Ask your AI builder to install it and break down one 30-second ad you admire; open the report.html.",
+    "prompt": "Install rea-video (github.com/JuneYaooo/rea-video) and break down this ad video shot by shot: hook, structure, how each shot was made, and a remake plan for my product.",
+    "try_url": "https://www.reavideo.ai/",
+    "pairs_with": [],
+    "stars_at_pick": 16964,
+    "created": "2026-10-29",
+    "license": "Apache-2.0",
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "picked_on": "2026-12-07",
+    "status": "new",
+    "notes": ""
   },
   {
     "repo": "mifi/lossless-cut",
