@@ -74,3 +74,14 @@ After a run adds tools, push from GitHub Desktop and the site rebuilds with them
 ```bash
 python docs/make_assets.py
 ```
+
+## Auto-push the radar's output
+
+A Windows task, **Repo Radar auto-push**, runs `scripts/autopush-radar.ps1` daily at 7 PM and 11:30 PM (and at the next
+start-up if the laptop was off). It commits and pushes **only** `catalog/` and `digests/`, so Vercel rebuilds with the new
+tools. It never touches other files, never force-pushes, and won't push if you have your own unpushed commits; in that case it
+commits the radar files and leaves the push to you. Every run is logged in `data/autopush.log`.
+
+- Run it now: `Start-ScheduledTask -TaskName "Repo Radar auto-push"`
+- Turn it off: `Disable-ScheduledTask -TaskName "Repo Radar auto-push"`
+- Remove it: `Unregister-ScheduledTask -TaskName "Repo Radar auto-push" -Confirm:$false`
