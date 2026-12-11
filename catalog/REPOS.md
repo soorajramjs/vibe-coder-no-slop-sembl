@@ -396,6 +396,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** anthropics/skills, rawgraphs/rawgraphs-app
 - **First try:** Open the gallery on the site, pick a timeline template, and ask Claude to write its text for a brand history. (https://infographic.antv.vision)
 
+### [arla6ka/design.how](https://github.com/arla6ka/design.how) · new · install once · status: new
+- **What:** A set of design skills for AI builders: build a design system for an app, move screens onto it, review a screen against design rules, and make your own logo, font or motion clip. Ships a few ready-made looks too.
+- **Why for you:** daily-reader is growing page by page (by day, by theme, search); the ui-review skill checks each new page against one set of rules so the site stays one look as it grows.
+- **Public why:** Stops an app built screen by screen with AI from drifting into five slightly different looks, and reviews any screen against plain design rules.
+- **Jobs:** make it look good, build an app faster
+- **Use when:** my app's pages don't look like they belong together, I want a screen reviewed for design problems, I want my own logo or font
+- **First try:** Install the skills with one npx line, open your app's folder and ask ui-review to review the home page. (https://design.how)
+
 ### [AstroDraw/AstroChart](https://github.com/AstroDraw/AstroChart) · evergreen · install once · status: new
 - **What:** A drawing library that turns planet positions into a clean astrology wheel picture on a web page.
 - **Why for you:** Pairs with an MIT astronomy engine to show a horoscope wheel without AGPL code.
@@ -486,6 +494,24 @@ While building, search it with `python radar.py find <words>`.
 - **Use when:** my app looks generic or AI-made, before showing the app to friends, landing page feels cheap
 - **Pairs with:** Leonxlnx/taste-skill, oil-oil/oil-ui
 - **First try:** Install the plugin, open your project and ask it to unslop your main screen; review the before/after.
+
+### [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) · evergreen · install once · status: new
+- **What:** An AI skill that turns any document into a native, editable PowerPoint: real slide masters, native shapes and data-backed charts and tables, not flat text boxes or a filled-in template.
+- **Why for you:** Slide themes are your lane-c priority and ppt-master came top in a 32-deck head-to-head for 'a PPTX a colleague will edit': the format brand-team decks have to be in.
+- **Public why:** Makes decks other people can actually edit in PowerPoint, with real charts and masters, straight from a report or notes.
+- **Jobs:** make slides and visuals
+- **Use when:** I need a PowerPoint my team will edit, I want to turn a report or notes into a deck, I need real charts in slides, not pictures of charts
+- **Pairs with:** op7418/guizang-ppt-skill
+- **First try:** Install it as a skill and feed it a two-page note; open the PPTX and check that the charts are editable. (https://hugohe3.github.io/ppt-master-examples/)
+
+### [hyhy111/game-assets-maker](https://github.com/hyhy111/game-assets-maker) · new · click and use · status: new
+- **What:** A free Windows and Mac desktop app that turns a short video into transparent PNG animation frames for games: it pulls frames, removes the background, aligns and trims them, and keeps each character's idle, walk and jump moves organised.
+- **Why for you:** For last-bencher you could film yourself throwing a chalk or ducking a duster on a plain wall and get a game-ready animation in three steps, no drawing skills needed.
+- **Public why:** Turns any short clip on a plain background into game animation frames, locally and free, so you can act out a move instead of drawing it.
+- **Jobs:** make games
+- **Use when:** I want a character animation but can't draw, I have a video clip I want to use as a game sprite, I need transparent frames for a 2D game
+- **Pairs with:** skulitom/Pixelbolt
+- **First try:** Install the Windows build, film a 3-second move against a plain wall on your phone, import it and export the transparent frames. (https://github.com/hyhy111/game-assets-maker/releases/latest)
 
 ### [jdan/98.css](https://github.com/jdan/98.css) · evergreen · click and use · status: new
 - **What:** One stylesheet that makes any web page look like Windows 98: buttons, windows, menus, title bars.
@@ -623,6 +649,15 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** heydamir/unslop
 - **First try:** Browse the 141 examples on ui.oiloil.org, then install the skill and ask for a three-direction comparison of your home screen. (https://ui.oiloil.org)
 
+### [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) · evergreen · install once · status: new
+- **What:** A slide skill that makes single-file web presentations in two strong looks, magazine-style or Swiss grid, with speaker notes, a rehearsal mode and matching cover images for social posts.
+- **Why for you:** For talks you present yourself, its Swiss and magazine looks are the anti-template style you want, and the same theme makes the Substack cover image so a talk and its post match.
+- **Public why:** Gives presentations a designed editorial look in one HTML file, with speaker notes and rehearsal built in, for talks you present from a browser.
+- **Jobs:** make slides and visuals, make it look good
+- **Use when:** I'm presenting from my own laptop and want it to look designed, I want slides and a matching cover image, I want to rehearse with speaker notes and timings
+- **Pairs with:** hugohe3/ppt-master
+- **First try:** Install with one npx line and ask for a 7-slide Swiss-style deck from any article you've written.
+
 ### [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) · evergreen · click and use · status: new
 - **What:** A free pixel-art editor with layers and animation that runs in the browser or as a desktop app.
 - **Why for you:** Draw or tweak sprites and animations for last-bencher without learning a paid tool.
@@ -712,6 +747,14 @@ While building, search it with `python radar.py find <words>`.
 - **Use when:** need a sign-in or pricing page, adding a cookie banner, want a nicer section fast
 - **Pairs with:** heydamir/unslop
 - **First try:** Open the live gallery, find the cookie banner or sign-in element and copy its prompt. (https://lucianlabs.dev/uxui-prompt/)
+
+### [skulitom/Pixelbolt](https://github.com/skulitom/Pixelbolt) · new · install once · status: new
+- **What:** Pixel art and sprite animation an AI assistant can make, check and fix: sprites, tiles, icons and fire, smoke, water or explosion effects from an editable recipe, exported as sprite sheets, GIFs and animated PNGs. Has a browser playground.
+- **Why for you:** Gives last-bencher real game art: chalk-dust puffs, a flying paper ball, a ceiling-fan loop, each kept as an editable recipe so Claude can change one frame without redrawing the rest.
+- **Public why:** Lets you get small 2D game art and effects from an AI that stays editable, so a fix is one pixel or one frame, not a full redraw.
+- **Jobs:** make games, make it look good
+- **Use when:** I need sprites or effects for a 2D browser game, I want pixel-art animations as GIFs or sprite sheets, I want to tweak game art by describing the change
+- **First try:** Open the browser playground, tweak the explosion generator and download a sprite sheet; then install the skill with one npx line. (https://skulitom.github.io/Pixelbolt/playground/)
 
 ### [skyzhao1223/free-for-creators](https://github.com/skyzhao1223/free-for-creators) · new · click and use · status: new
 - **What:** 226 free asset sources (music, sound effects, footage, photos, fonts, icons, palettes), each marked for licence, attribution and whether it's safe for monetized use. Links checked weekly.
@@ -922,6 +965,14 @@ While building, search it with `python radar.py find <words>`.
 - **Jobs:** study a brand or market
 - **Use when:** I want to know which brands AI assistants recommend, I want to track my brand's visibility in AI answers, I want a cheap alternative to paid AEO/GEO tools
 - **First try:** Open the demo report in the browser, then have your AI builder install it and run the free site audit on one brand's website. (https://alexjcomeau.github.io/marmalade/)
+
+### [aronhy/marketing-skill-hub](https://github.com/aronhy/marketing-skill-hub) · new · install once · status: new
+- **What:** A bundle of marketing skills for AI assistants: a 90-day growth plan, Meta, Google and TikTok ad copy and reviews, UGC video briefs, creator outreach, email and SEO, plus a glossary of 80+ ad metrics with a worked example.
+- **Why for you:** Its ad-review skill reads a screenshot of an ads dashboard, no exports or logins, so you can sanity-check a D2C brand's Meta or Google numbers against a written playbook before a review meeting.
+- **Public why:** Gives a small team without a marketing department repeatable playbooks for ads, creators and email, and reviews ad results from a plain screenshot.
+- **Jobs:** study a brand or market, automate routine work
+- **Use when:** I want a second opinion on how my ads are doing, I need ad copy in several angles fast, I want a 90-day marketing plan for a new product
+- **First try:** Install the plugin, run growth-strategy for one product you know, then hand the ad-review skill a screenshot of any campaign dashboard.
 
 ### [backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill) · new · click and use · status: new
 - **What:** 365 free marketing method cards (English and Traditional Chinese) organised like specialist departments: positioning, pricing, promotions, ad copy, Meta and Google ads, SEO and AI search.
@@ -1557,6 +1608,14 @@ While building, search it with `python radar.py find <words>`.
 
 ## i. Maps and location
 
+### [ACoci86/roughMaps](https://github.com/ACoci86/roughMaps) · new · click and use · status: new
+- **What:** A free browser app that redraws any real place from OpenStreetMap as a hand-drawn map in one of 55 looks (watercolour, ink, treasure map, blueprint), with your own pins and routes, ready to download and print.
+- **Why for you:** last-bencher runs on school-desk nostalgia: a hand-drawn map of a real school's streets, pinned with the canteen and the bus stop, is a ready level backdrop or share card, made with no code.
+- **Public why:** Makes a crafted, hand-drawn map of any real place in minutes, for posters, invitations, game backdrops or a story about a neighbourhood.
+- **Jobs:** map locations, make it look good, make games
+- **Use when:** I want a map that looks drawn, not like Google Maps, I want to mark a few places or a route on a real street map, I need a map image for a game, poster or post
+- **First try:** Open the app, search your old school's street, pick 'Picture book' or 'Chalkboard', drop three pins and download the PNG. (https://roughmaps.pages.dev/app)
+
 ### [dropdevrahul/pincodes-india](https://github.com/dropdevrahul/pincodes-india) · evergreen · click and use · status: new
 - **What:** A copy of the official India Post pincode directory as one CSV: about 1.57 lakh post offices with pincode, district, state and latitude-longitude.
 - **Why for you:** Turn pincode-only retailer or consumer lists into lat-long and district so they can be mapped in kepler.gl or rolled up by state.
@@ -1796,6 +1855,14 @@ While building, search it with `python radar.py find <words>`.
 - **Pairs with:** mltframework/shotcut, SubtitleEdit/subtitleedit
 - **First try:** Download the Windows ZIP, run MoneyPrinterTurbo.exe, add an AI API key and a free Pexels key, and make one 30-second video.
 - **Notes:** Needs an LLM API key and setup; good for seeing how faceless short videos are made.
+
+### [joeseesun/subcast](https://github.com/joeseesun/subcast) · new · click and use · status: new
+- **What:** A desktop app that subscribes to YouTube channels and podcast feeds, transcribes episodes on your own PC when there are no captions, and gives you an AI summary, a timeline and Q&A where every answer links back to the exact second.
+- **Why for you:** Your podcast tier is 90-odd 20VC and Senra transcripts you search but never re-listen to; SubCast subscribes to those shows and lets you ask an episode a question and jump straight to the quote.
+- **Public why:** Turns a three-hour podcast or YouTube interview into something you can skim, question and quote, with timestamps, instead of listening end to end.
+- **Jobs:** make podcasts and content, try AI apps
+- **Use when:** I want the key points of a long podcast without listening to all of it, I want to quote an interview with the exact timestamp, I follow several YouTube channels and podcasts and want them in one place
+- **First try:** Install the Windows build (SmartScreen will warn, it isn't code-signed yet), switch the interface to English, paste one 20VC episode link and ask it for the three strongest claims with timestamps. (https://subcast.qiaomu.ai)
 
 ### [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) · new · install once · status: new
 - **What:** Breaks any video down shot by shot: whether each shot was filmed, AI-generated or coded, how it was made, and a plan to remake it, as a readable report.
