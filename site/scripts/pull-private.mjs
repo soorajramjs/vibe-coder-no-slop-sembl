@@ -31,17 +31,30 @@ for (const f of [".env.local", ".env"]) {
 }
 
 const dir = process.env.PRIVATE_DIR || resolve(ROOT, "..", "..", "..", "repo-radar-private");
-const repo = process.env.PRIVATE_REPO;
-const token = process.env.PRIVATE_TOKEN;
-const branch = process.env.PRIVATE_BRANCH || "main";
+// Trimmed, because a pasted value often carries a stray space or line break. A full URL is accepted too.
+const repo = (process.env.PRIVATE_REPO || "").trim().replace(/^https:\/\/github\.com\//, "").replace(/\.git$|\/$/g, "");
+const token = (process.env.PRIVATE_TOKEN || "").trim();
+const branch = (process.env.PRIVATE_BRANCH || "main").trim();
 
 async function fromGitHub(name) {
   const url = `https://api.github.com/repos/${repo}/contents/${name.split("/").map(encodeURIComponent).join("/")}?ref=${branch}`;
   const res = await fetch(url, {
     headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.raw+json", "User-Agent": "pull-private" },
   });
-  if (!res.ok) throw new Error(`GitHub said ${res.status} for ${name}`);
+  if (!res.ok) throw new Error(`GitHub said ${res.status} for ${name}. ${await why(res.status, name)}`);
   return Buffer.from(await res.arrayBuffer());
+}
+
+/** Turns a bare 401/404 into a plain reason: bad token, repo not shared with the token, or file missing. */
+async function why(status, name) {
+  if (status === 401) return "The token is wrong or expired: make a new one and update PRIVATE_TOKEN.";
+  const h = { Authorization: `Bearer ${token}`, "User-Agent": "pull-private" };
+  const r = await fetch(`https://api.github.com/repos/${repo}`, { headers: h }).catch(() => null);
+  if (!r || r.status === 404)
+    return `The token can't see "${repo}". Check PRIVATE_REPO is exactly owner/name, and that the token's ` +
+      "Resource owner is that owner, with this repo under Repository access and Contents: Read-only.";
+  if (!r.ok) return `GitHub answered ${r.status} for the repo itself.`;
+  return `The repo is visible, but ${name} isn't on branch "${branch}". Push it, or set PRIVATE_BRANCH.`;
 }
 
 let failed = false;
@@ -57,7 +70,7 @@ for (const [name, target] of Object.entries(FILES)) {
       writeFileSync(out, await fromGitHub(name));
       console.log(`pull-private: ${name} from the private repo`);
     } catch (e) {
-      console.error(`pull-private: ${e.message}. Check PRIVATE_REPO and PRIVATE_TOKEN.`);
+      console.error(`pull-private: ${e.message}`);
       failed = true;
     }
   } else if (existsSync(out)) {
