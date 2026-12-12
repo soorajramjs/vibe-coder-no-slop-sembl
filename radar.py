@@ -1,6 +1,6 @@
 """Repo Radar: the store of every repo picked for the digest.
 
-catalog/repos.json is the source of truth. REPOS.md and repos.csv are rebuilt from it.
+catalog/repos.json (in the private folder) is the source of truth. REPOS.md and repos.csv are rebuilt from it.
 
   python radar.py add picks.json          merge new picks (refuses repeats), then rebuild
   python radar.py seen                    every repo already picked (for the next run's no-repeat check)
@@ -13,12 +13,15 @@ catalog/repos.json is the source of truth. REPOS.md and repos.csv are rebuilt fr
   python radar.py resurfaced owner/repo   mark a stale pick as resurfaced once (then it is left alone)
   python radar.py jobs                    the "I want to..." job list and counts
 """
-import csv, json, sys
+import csv, json, os, sys
 from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STORE = ROOT / "catalog" / "repos.json"
+# The catalog, runs and digests live in the private companion folder (its own private repo), not in this repo.
+# PRIVATE_DIR overrides; the default is a repo-radar-private folder two levels up.
+PRIVATE = Path(os.environ.get("PRIVATE_DIR") or ROOT.parent.parent / "repo-radar-private")
+STORE = PRIVATE / "catalog" / "repos.json"
 LANES = {"a": "Data collection", "b": "Public datasets", "c": "Design themes",
          "d": "Consumer AI apps", "e": "Consumer and FMCG", "f": "Plug-and-play trending",
          "g": "Analyse data without code", "h": "Field and retail ops", "i": "Maps and location",
@@ -51,7 +54,7 @@ def save(rows):
 
 def build(rows=None):
     rows = load() if rows is None else rows
-    with open(ROOT / "catalog" / "repos.csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open(PRIVATE / "catalog" / "repos.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
         w.writeheader()
         for r in rows:
@@ -79,7 +82,7 @@ def build(rows=None):
             if r.get("notes"):
                 out.append(f"- **Notes:** {r['notes']}")
             out.append("")
-    (ROOT / "catalog" / "REPOS.md").write_text("\n".join(out), encoding="utf-8")
+    (PRIVATE / "catalog" / "REPOS.md").write_text("\n".join(out), encoding="utf-8")
 
 
 def add(path):

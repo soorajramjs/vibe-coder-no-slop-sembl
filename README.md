@@ -79,10 +79,24 @@ That discovery was luck. Sembl makes it a habit: a hand-checked catalog, sorted 
 
 Repo Radar keeps Sembl fresh. Every Monday, Wednesday and Friday it:
 1. searches GitHub for repos created in the last 90 days, plus a few proven older ones
-2. reads each README and keeps only tools that pass the filter in [`profile.md`](profile.md): useful without real coding, no coding agents, no fake installers
-3. adds the picks to the catalog, prompts included
+2. reads each README and keeps only tools that pass my filter: 14 topic lanes (data collection, public datasets, design
+   themes, consumer AI apps, analysing data without code, maps, automation, making content, production-readiness, open
+   models, extending Claude and more) and three gates, all of which must pass:
+   - **Lane fit:** it belongs clearly to one lane.
+   - **Usable within a week without real coding:** a browser version, an installer, a copy-in theme, or something an AI
+     builder can install in one go. The effort label is honest.
+   - **Hard no-list:** coding agents, agent swarms, IDEs, frameworks, dev infra, "Pro"/cracked installers, anti-detect
+     tools, and anything that looks up private people.
+3. adds the picks to the catalog, each with a public "why", when to use it, the time it takes and a ready prompt
 
-It also emails a short digest to its owner. The site rebuilds from the catalog on the next push.
+It also emails a short digest to its owner, then the site rebuilds with the new tools.
+
+**What stays private.** The filter itself, the run guide, the search queries, the full catalog with my own notes on each
+tool, and the digests live in a private companion repo. This repo holds the site and the catalog commands. Before every
+build, [`site/scripts/pull-private.mjs`](site/scripts/pull-private.mjs) fetches the catalog (from the private folder on my
+PC, or on Vercel from the private repo with a read-only token), and
+[`export-catalog.mjs`](site/scripts/export-catalog.mjs) keeps only the public fields for the site. To run your own radar,
+start a `repo-radar-private` folder with your own `catalog/repos.json`; the [setup guide](docs/setup.md) shows how.
 
 ```bash
 python radar.py find survey      # search the catalog
@@ -106,13 +120,13 @@ Without switchboard settings, planning falls back to keyword matching only. The 
 
 | File | What it holds |
 |---|---|
-| [`catalog/repos.json`](catalog/repos.json) | Every tool: what it is, why, topics, when to use it, time, prompt. The source of truth |
-| [`profile.md`](profile.md) | The filter: topics, gates, picking rules |
 | [`site/`](site) | The Sembl website (Next.js). [`scripts/export-catalog.mjs`](site/scripts/export-catalog.mjs) copies public fields only |
+| [`site/scripts/pull-private.mjs`](site/scripts/pull-private.mjs) | Brings the private catalog in before dev and build (private folder, or private repo + token) |
 | [`site/app/api/match/route.ts`](site/app/api/match/route.ts) | Plan my app: parts, quick questions, a repo or written-out logic per part |
 | [`site/app/api/explore/route.ts`](site/app/api/explore/route.ts) | Explore repos: one question, answered only from the catalog |
-| `radar.py`, `scout.py`, `render_email.py` | Repo Radar: catalog commands, fresh-repo search, the email |
-| [`RUN_GUIDE.md`](RUN_GUIDE.md) | Step by step for each scheduled radar run |
+| `radar.py`, `render_email.py` | Repo Radar: catalog commands and the email (they read and write the private folder) |
+| [`scripts/autopush-radar.ps1`](scripts/autopush-radar.ps1) | Pushes the private catalog after a run, then asks Vercel to rebuild |
+| *private repo* | `catalog/repos.json` (the source of truth), `profile.md` (the filter), `RUN_GUIDE.md`, `scout.py`, `digests/` |
 
 ## License
 

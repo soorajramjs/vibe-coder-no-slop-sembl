@@ -1,6 +1,6 @@
 """Render a radar run into an Outlook-safe HTML email and a Markdown copy.
 
-  python render_email.py data/run_<date>.json
+  python render_email.py <private folder>/data/run_<date>.json
 
 Run file shape:
 {"date": "2026-12-07",
@@ -9,7 +9,7 @@ Run file shape:
  "back_from_shelf": {"repo": "owner/repo", "note": "..."} or null,
  "left_out": "one line on what was considered and dropped",
  "empty_lanes": ["f"]}
-Writes digests/<date>.html and digests/<date>.md, and prints the subject line.
+Writes digests/<date>.html and digests/<date>.md in the private folder, and prints the subject line.
 """
 import html, json, sys
 from datetime import date
@@ -17,7 +17,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from radar import LANES, load  # noqa: E402
+from radar import LANES, PRIVATE, load  # noqa: E402
+
+DIGESTS = PRIVATE / "digests"
 
 INK, MUTED, PAPER, RULE, ACCENT, TINT = "#1f1d1a", "#6b655c", "#fbf8f2", "#e3dccf", "#b4441f", "#f3ebdc"
 SERIF = "Georgia, 'Times New Roman', serif"
@@ -59,7 +61,7 @@ def main(run_path):
     picks = [cat[p.lower()] for p in run["picks"]]
     d = date.fromisoformat(run["date"])
     nice = f"{d.day} {d.strftime('%b %Y')}"
-    issues = len(list((ROOT / "digests").glob("*.html"))) + 1
+    issues = len(list(DIGESTS.glob("*.html"))) + 1
     new = sum(p["type"] != "evergreen" for p in picks)
 
     body = [f'''<div style="font:700 12px {SANS};letter-spacing:2px;text-transform:uppercase;color:{ACCENT}">Repo Radar · {nice}</div>
@@ -107,9 +109,9 @@ def main(run_path):
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%"><tr><td>
 {"".join(body)}
 </td></tr></table></td></tr></table></body></html>'''
-    (ROOT / "digests").mkdir(exist_ok=True)
-    (ROOT / "digests" / f"{run['date']}.html").write_text(page, encoding="utf-8")
-    (ROOT / "digests" / f"{run['date']}.md").write_text("\n".join(md), encoding="utf-8")
+    DIGESTS.mkdir(exist_ok=True)
+    (DIGESTS / f"{run['date']}.html").write_text(page, encoding="utf-8")
+    (DIGESTS / f"{run['date']}.md").write_text("\n".join(md), encoding="utf-8")
     lead = t["repo"].split("/")[-1] if t else picks[0]["repo"].split("/")[-1]
     print(f"SUBJECT: Repo Radar · {nice} · {len(picks)} picks · try {lead} today")
 

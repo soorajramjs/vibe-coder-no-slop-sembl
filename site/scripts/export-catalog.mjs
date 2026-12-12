@@ -1,11 +1,12 @@
-// Builds data/tools.json for the site from ../catalog/repos.json, keeping PUBLIC fields only.
+// Builds data/tools.json for the site from the private catalog, keeping PUBLIC fields only.
+// scripts/pull-private.mjs fetches the catalog into data/repos.private.json first (git-ignored).
 // Personal fields (why_for_you, first_try, notes, status, try_today, resurfaced) never reach the site.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const src = join(here, "..", "..", "catalog", "repos.json");
+const src = join(here, "..", "data", "repos.private.json");
 const out = join(here, "..", "data", "tools.json");
 
 const rows = JSON.parse(readFileSync(src, "utf-8"));

@@ -40,8 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# generated from ../catalog by scripts/export-catalog.mjs
-/data/tools.json
+# private catalog (pulled by scripts/pull-private.mjs) and what export-catalog.mjs builds from it
+/data/
 !.env.example
 
 .vercel
