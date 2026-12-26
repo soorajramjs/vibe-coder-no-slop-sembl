@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370">
+<rect width="1200" height="370" fill="#f6f7f5"/>
+<rect x="40" y="26" width="1120" height="318" fill="#ffffff" stroke="#16181d" stroke-width="3"/>
+<g transform="translate(86 66) scale(1.125)"><g fill="#16181d"><rect x="4" y="4" width="17" height="17" rx="3"/><rect x="26" y="4" width="17" height="17" rx="3"/><rect x="4" y="26" width="17" height="17" rx="3"/></g><path d="M4 23.5H23.5V4" fill="none" stroke="#2350c8" stroke-width="2" stroke-dasharray="2.6 2.2"/><path d="M23.5 23.5L29.5 29.5" stroke="#2350c8" stroke-width="2"/><rect x="29" y="29" width="15" height="15" rx="3" fill="#2350c8" transform="rotate(-10 36.5 36.5)"/></g>
+<text x="156" y="114" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="1" fill="#16181d">Sembl</text>
+<line x1="356" y1="78" x2="356" y2="112" stroke="#16181d" stroke-width="3"/>
+<text x="374" y="104" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#16181d">by Sooraj Ram</text>
+<text x="88" y="164" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="0" fill="#16181d">Don't ship the toy version.</text>
+<text x="88" y="200" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="0" fill="#2350c8">Build your app from proven parts. No AI slop.</text>
+<text x="88" y="232" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#545a64">Describe it, answer a few taps, review the parts, copy one prompt.</text>
+<rect x="88" y="256" width="600" height="62" fill="#dfe7fb" stroke="#16181d" stroke-width="3"/>
+<text x="106" y="282" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="0" fill="#16181d">What are you building?</text>
+<text x="106" y="306" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#16181d">an app where I save recipes and plan my week|</text>
+<rect x="704" y="256" width="160" height="62" fill="#2350c8" stroke="#16181d" stroke-width="3"/>
+<text x="784" y="293" text-anchor="middle" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0" fill="#ffffff">Plan my app</text>
+<rect x="900" y="120" width="230" height="50" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+<text x="914" y="152" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="0" fill="#2350c8">01</text>
+<text x="950" y="151" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="0" fill="#16181d">recipe-scrapers</text>
+<rect x="1058" y="132" width="62" height="26" rx="13" fill="none" stroke="#2350c8" stroke-width="2"/>
+<text x="1089" y="150" text-anchor="middle" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#2350c8">20 min</text>
+<rect x="900" y="182" width="230" height="50" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+<text x="914" y="214" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="0" fill="#2350c8">02</text>
+<text x="950" y="213" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="0" fill="#16181d">unslop</text>
+<rect x="1058" y="194" width="62" height="26" rx="13" fill="none" stroke="#2350c8" stroke-width="2"/>
+<text x="1089" y="212" text-anchor="middle" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#2350c8">20 min</text>
+<rect x="900" y="244" width="230" height="50" fill="#ffffff" stroke="#16181d" stroke-width="2"/>
+<text x="914" y="276" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="0" fill="#2350c8">03</text>
+<text x="950" y="275" text-anchor="start" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="0" fill="#16181d">Supabase</text>
+<rect x="1058" y="256" width="62" height="26" rx="13" fill="none" stroke="#2350c8" stroke-width="2"/>
+<text x="1089" y="274" text-anchor="middle" font-family="'Saira Condensed','Arial Narrow',Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#2350c8">20 min</text>
+<text x="900" y="104" text-anchor="start" font-family="'Atkinson Hyperlegible',Verdana,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="0" fill="#545a64">A repo for each part:</text>
+</svg>
