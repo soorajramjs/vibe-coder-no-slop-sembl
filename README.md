@@ -28,7 +28,7 @@
 
 > **Want the full code?** [Message me on LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162), more than happy to share it.<br>
 > I'd rather teach people than feed bots that copy everything and learn nothing from it.<br>
-> So this came through my gateway: the idea is open to everyone, the code goes person to person.
+> So this came through my gateway ([know more about it here](https://github.com/soorajramjs/myopensource)): the idea is open to everyone, the code goes person to person.
 
 ## What is this
 
